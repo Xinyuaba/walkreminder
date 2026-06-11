@@ -1,0 +1,16 @@
+{
+  "interval_minutes": 60,
+  "work_hours_enabled": false,
+  "work_hours_start": "09:00",
+  "work_hours_end": "18:00",
+  "rest_duration_minutes": 5,
+  "snooze_minutes": 5,
+  "channels": {
+    "toast": true,
+    "popup": true,
+    "wecom": false
+  },
+  "wecom_webhook_url": "",
+  "sound_file": "sound2_ding_dong.wav",
+  "autostart": true
+}
